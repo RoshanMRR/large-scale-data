@@ -1,0 +1,8 @@
+# the full generated dataset is large (100MB+) -- regenerate it locally,
+# don't commit it. The small sample CSV is kept for quick inspection.
+data/transactions.csv
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+.venv/
